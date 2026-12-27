@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Pickle Website e-commerce storefront preview">
+  <defs>
+    <radialGradient id="wall" cx="70%" cy="18%" r="90%">
+      <stop offset="0" stop-color="#7A4A2C"/>
+      <stop offset="1" stop-color="#3A241C"/>
+    </radialGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C97B32"/>
+      <stop offset="1" stop-color="#8E431E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect x="52" y="44" width="696" height="412" rx="24" fill="#F2EEE9"/>
+  <path d="M52 68a24 24 0 0 1 24-24h648a24 24 0 0 1 24 24v30H52z" fill="#E8E1DA"/>
+  <circle cx="80" cy="69" r="5" fill="#C4B0B0"/>
+  <circle cx="98" cy="69" r="5" fill="#D9C6B2"/>
+  <circle cx="116" cy="69" r="5" fill="#A4552C"/>
+  <text x="400" y="73" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#857878" text-anchor="middle">pickle-website · html, css, php, mysql, javascript</text>
+  <rect x="52" y="98" width="696" height="46" fill="#262523"/>
+  <text x="78" y="126" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600" fill="#F2EEE9">Mango Pickle Co.</text>
+  <text x="390" y="125" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#C4B0B0">Home</text>
+  <text x="450" y="125" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#C4B0B0">Shop</text>
+  <text x="500" y="125" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#C4B0B0">Wishlist</text>
+  <rect x="640" y="111" width="86" height="22" rx="11" fill="#A4552C"/>
+  <text x="683" y="126" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#F2EEE9" text-anchor="middle">CART (2)</text>
+  <text x="78" y="178" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="2" fill="#A4552C">FRESHLY MADE · ORDER ONLINE</text>
+  <text x="78" y="206" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#1A1818">Mango pickles, packed with flavour</text>
+  <rect x="78" y="224" width="644" height="216" rx="14" fill="#EAE3DC"/>
+  <rect x="96" y="242" width="196" height="180" rx="12" fill="#F8F5F2"/>
+  <rect x="150" y="258" width="88" height="92" rx="8" fill="url(#jar)"/>
+  <rect x="164" y="250" width="60" height="12" rx="4" fill="#7A8670"/>
+  <rect x="162" y="290" width="64" height="32" rx="3" fill="#F2EEE9" opacity="0.9"/>
+  <text x="194" y="309" font-family="Segoe UI, system-ui, sans-serif" font-size="8" font-weight="600" fill="#1A1818" text-anchor="middle">MANGO</text>
+  <text x="112" y="376" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#1A1818">Classic Mango Pickle</text>
+  <text x="112" y="394" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#857878">₹ 240 · 500g</text>
+  <text x="266" y="394" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#A4552C">♥</text>
+  <rect x="112" y="400" width="164" height="16" rx="8" fill="#A4552C"/>
+  <text x="194" y="412" font-family="Segoe UI, system-ui, sans-serif" font-size="8" fill="#F2EEE9" text-anchor="middle">Add to Cart</text>
+  <rect x="302" y="242" width="196" height="180" rx="12" fill="#F8F5F2"/>
+  <rect x="356" y="258" width="88" height="92" rx="8" fill="url(#jar)"/>
+  <rect x="370" y="250" width="60" height="12" rx="4" fill="#7A8670"/>
+  <rect x="368" y="290" width="64" height="32" rx="3" fill="#F2EEE9" opacity="0.9"/>
+  <text x="400" y="309" font-family="Segoe UI, system-ui, sans-serif" font-size="8" font-weight="600" fill="#1A1818" text-anchor="middle">SPICY</text>
+  <text x="318" y="376" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#1A1818">Spicy Mango Pickle</text>
+  <text x="318" y="394" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#857878">₹ 260 · 500g</text>
+  <text x="472" y="394" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#A4552C">♥</text>
+  <rect x="318" y="400" width="164" height="16" rx="8" fill="#A4552C"/>
+  <text x="400" y="412" font-family="Segoe UI, system-ui, sans-serif" font-size="8" fill="#F2EEE9" text-anchor="middle">Add to Cart</text>
+  <rect x="508" y="242" width="196" height="180" rx="12" fill="#F8F5F2"/>
+  <rect x="562" y="258" width="88" height="92" rx="8" fill="url(#jar)"/>
+  <rect x="576" y="250" width="60" height="12" rx="4" fill="#7A8670"/>
+  <rect x="574" y="290" width="64" height="32" rx="3" fill="#F2EEE9" opacity="0.9"/>
+  <text x="606" y="309" font-family="Segoe UI, system-ui, sans-serif" font-size="8" font-weight="600" fill="#1A1818" text-anchor="middle">SWEET</text>
+  <text x="524" y="376" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#1A1818">Sweet Mango Pickle</text>
+  <text x="524" y="394" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#857878">₹ 250 · 500g</text>
+  <text x="678" y="394" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#A4552C">♥</text>
+  <rect x="524" y="400" width="164" height="16" rx="8" fill="#A4552C"/>
+  <text x="606" y="412" font-family="Segoe UI, system-ui, sans-serif" font-size="8" fill="#F2EEE9" text-anchor="middle">Add to Cart</text>
+</svg>

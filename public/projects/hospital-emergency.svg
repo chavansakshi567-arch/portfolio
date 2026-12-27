@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Hospital Emergency Management System desktop app preview">
+  <defs>
+    <radialGradient id="wall" cx="70%" cy="18%" r="90%">
+      <stop offset="0" stop-color="#3B4B6B"/>
+      <stop offset="1" stop-color="#1B2740"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect x="52" y="44" width="696" height="412" rx="24" fill="#F2EEE9"/>
+  <path d="M52 68a24 24 0 0 1 24-24h648a24 24 0 0 1 24 24v30H52z" fill="#E8E1DA"/>
+  <circle cx="80" cy="69" r="5" fill="#C4B0B0"/>
+  <circle cx="98" cy="69" r="5" fill="#D9C6B2"/>
+  <circle cx="116" cy="69" r="5" fill="#7A8670"/>
+  <text x="400" y="73" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#857878" text-anchor="middle">hospital-emergency · tkinter + openpyxl</text>
+  <rect x="72" y="116" width="298" height="318" rx="14" fill="#EAE3DC"/>
+  <rect x="72" y="116" width="298" height="40" rx="14" fill="#22304A"/>
+  <path d="M72 142h298v14H72z" fill="#22304A"/>
+  <text x="88" y="142" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#F2EEE9">Emergency Patient Registration</text>
+  <text x="88" y="178" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.6" fill="#857878">SERIAL NO · AUTO</text>
+  <rect x="88" y="186" width="120" height="26" rx="6" fill="#F8F5F2"/>
+  <text x="98" y="203" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#1A1818">EM-00042</text>
+  <text x="224" y="203" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#7A8670">AUTO-GENERATED</text>
+  <text x="88" y="236" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.6" fill="#857878">PATIENT NAME</text>
+  <rect x="88" y="244" width="266" height="26" rx="6" fill="#F8F5F2"/>
+  <text x="98" y="261" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#1A1818">Patient record</text>
+  <text x="88" y="294" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.6" fill="#857878">AGE / CONTACT</text>
+  <rect x="88" y="302" width="126" height="26" rx="6" fill="#F8F5F2"/>
+  <rect x="228" y="302" width="126" height="26" rx="6" fill="#F8F5F2"/>
+  <text x="88" y="352" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.6" fill="#857878">EMERGENCY TYPE</text>
+  <rect x="88" y="360" width="266" height="26" rx="6" fill="#F8F5F2"/>
+  <text x="98" y="377" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#1A1818">Select category</text>
+  <rect x="88" y="398" width="128" height="26" rx="13" fill="#7A8670"/>
+  <text x="152" y="415" font-family="Segoe UI, system-ui, sans-serif" font-size="10" font-weight="600" fill="#F2EEE9" text-anchor="middle">Save Record</text>
+  <rect x="226" y="398" width="128" height="26" rx="13" fill="#F2EEE9" stroke="#C4B0B0"/>
+  <text x="290" y="415" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#1A1818" text-anchor="middle">Clear</text>
+  <rect x="386" y="116" width="342" height="40" rx="12" fill="#22304A"/>
+  <text x="404" y="141" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#F2EEE9">Searchable Records</text>
+  <rect x="628" y="125" width="86" height="22" rx="11" fill="#F2EEE9" opacity="0.16"/>
+  <text x="671" y="139" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#F2EEE9" text-anchor="middle">SEARCH...</text>
+  <rect x="386" y="166" width="342" height="268" rx="12" fill="#EAE3DC"/>
+  <rect x="386" y="166" width="342" height="30" rx="12" fill="#DED6CE"/>
+  <path d="M386 186h342v10H386z" fill="#DED6CE"/>
+  <text x="402" y="185" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6F6260">SERIAL</text>
+  <text x="472" y="185" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6F6260">PATIENT</text>
+  <text x="592" y="185" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6F6260">TYPE</text>
+  <text x="678" y="185" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6F6260">STATUS</text>
+  <line x1="402" y1="222" x2="712" y2="222" stroke="#D4CBC3"/>
+  <line x1="402" y1="270" x2="712" y2="270" stroke="#D4CBC3"/>
+  <line x1="402" y1="318" x2="712" y2="318" stroke="#D4CBC3"/>
+  <line x1="402" y1="366" x2="712" y2="366" stroke="#D4CBC3"/>
+  <text x="402" y="212" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#1A1818">EM-00042</text>
+  <text x="472" y="212" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#1A1818">Registered</text>
+  <text x="592" y="212" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#6F6260">Emergency</text>
+  <circle cx="686" cy="209" r="4" fill="#7A8670"/>
+  <text x="402" y="260" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#1A1818">EM-00041</text>
+  <text x="472" y="260" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#1A1818">Registered</text>
+  <text x="592" y="260" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#6F6260">Urgent</text>
+  <circle cx="686" cy="257" r="4" fill="#A4552C"/>
+  <text x="402" y="308" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#1A1818">EM-00040</text>
+  <text x="472" y="308" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#1A1818">Registered</text>
+  <text x="592" y="308" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#6F6260">General</text>
+  <circle cx="686" cy="305" r="4" fill="#7A8670"/>
+  <text x="402" y="356" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#1A1818">EM-00039</text>
+  <text x="472" y="356" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#1A1818">Registered</text>
+  <text x="592" y="356" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#6F6260">Emergency</text>
+  <circle cx="686" cy="353" r="4" fill="#7A8670"/>
+  <rect x="402" y="390" width="310" height="26" rx="8" fill="#F2EEE9"/>
+  <text x="416" y="407" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#6F6260">VALIDATED · SAVED TO EXCEL VIA OPENPYXL</text>
+</svg>
